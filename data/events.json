@@ -1,0 +1,14 @@
+[
+  {
+    "time": "02:30",
+    "event": "door_open",
+    "occupancy": "empty",
+    "signal": "active"
+  },
+  {
+    "time": "14:00",
+    "event": "motion",
+    "occupancy": "home",
+    "signal": "active"
+  }
+]
